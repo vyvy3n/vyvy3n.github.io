@@ -1,14 +1,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap');
 
 :root {
-  --bg: #faf8f4;
-  --surface: #ffffff;
+  --bg: #fefbf5;
+  --surface: #fffefc;
   --ink: #17150f;
   --ink-2: #4a463d;
   --ink-3: #8a8478;
-  --line: #e8e3d9;
-  --accent: #d4531c;
-  --accent-soft: #fbeee6;
+  --line: #ebe4d6;
+  --head: #394661;
+  --link: #427e3e;
+  --accent: #b6274e;
+  --accent-soft: #f8e9ec;
   --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
   --max: 920px;
@@ -32,11 +34,11 @@ body {
 a { color: inherit; text-decoration: none; }
 
 p a, li a, .bio a {
-  color: var(--ink);
+  color: var(--link);
   border-bottom: 1px solid var(--line);
   transition: border-color .15s ease, color .15s ease;
 }
-p a:hover, li a:hover, .bio a:hover { color: var(--accent); border-color: var(--accent); }
+p a:hover, li a:hover, .bio a:hover { color: var(--ink); border-color: var(--ink); }
 
 ::selection { background: var(--accent); color: #fff; }
 
@@ -47,7 +49,7 @@ p a:hover, li a:hover, .bio a:hover { color: var(--accent); border-color: var(--
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(250, 248, 244, .85);
+  background: rgba(254, 251, 245, .85);
   backdrop-filter: saturate(160%) blur(10px);
   -webkit-backdrop-filter: saturate(160%) blur(10px);
   border-bottom: 1px solid transparent;
@@ -60,7 +62,7 @@ p a:hover, li a:hover, .bio a:hover { color: var(--accent); border-color: var(--
   justify-content: space-between;
   height: 64px;
 }
-.nav-name { font-family: var(--serif); font-size: 24px; letter-spacing: -.01em; }
+.nav-name { font-family: var(--serif); font-size: 24px; letter-spacing: -.01em; color: var(--head); }
 .nav-links { display: flex; gap: 26px; font-size: 14px; color: var(--ink-2); }
 .nav-links a:hover { color: var(--accent); }
 
@@ -87,6 +89,7 @@ p a:hover, li a:hover, .bio a:hover { color: var(--accent); border-color: var(--
   line-height: 1;
   letter-spacing: -.02em;
   margin: 0 0 22px;
+  color: var(--head);
 }
 .hero h1 em { font-style: italic; color: var(--ink-2); }
 .bio p { margin: 0 0 14px; color: var(--ink-2); font-size: 17px; }
@@ -137,6 +140,7 @@ h2 {
   line-height: 1.1;
   letter-spacing: -.015em;
   margin: 0;
+  color: var(--head);
 }
 .section-head .aside { font-size: 14px; color: var(--ink-3); }
 .section-head .aside a:hover { color: var(--accent); }
@@ -175,6 +179,7 @@ h2 {
 }
 .pubs .pub:last-child { border-bottom: 1px solid var(--line); }
 .pub-title { font-size: 17px; font-weight: 600; line-height: 1.4; margin: 0 0 6px; letter-spacing: -.005em; }
+.pub-title a, .entry h3 a { color: var(--ink); }
 .pub-title a { border-bottom: 1px solid transparent; transition: border-color .15s, color .15s; }
 .pub-title a:hover { color: var(--accent); border-color: var(--accent); }
 .authors { font-size: 14px; color: var(--ink-2); margin: 0 0 4px; }
