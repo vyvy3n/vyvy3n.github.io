@@ -113,7 +113,7 @@ p a:hover, li a:hover, .bio a:hover { color: var(--accent); border-color: var(--
 
 .portrait {
   width: 240px;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   border-radius: 20px;
   overflow: hidden;
   background: var(--line);
@@ -230,20 +230,9 @@ a.tag:hover { border-color: var(--ink); color: var(--ink); }
 .entry b { color: var(--ink); font-weight: 600; }
 
 /* Awards */
-.plain { list-style: none; margin: 0; padding: 0; }
-.plain li {
-  display: grid;
-  grid-template-columns: 56px 1fr;
-  gap: 14px;
-  padding: 13px 0;
-  border-top: 1px solid var(--line);
-  font-size: 15px;
-  color: var(--ink-2);
-}
-.plain li:last-child { border-bottom: 1px solid var(--line); }
-.plain .y { font-size: 13px; color: var(--ink-3); padding-top: 2px; font-variant-numeric: tabular-nums; }
-.plain b { color: var(--ink); font-weight: 600; }
-.plain .sub { display: block; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+.awards { list-style: none; margin: 0; padding: 0; }
+.awards li { padding: 3px 0; font-size: 15px; color: var(--ink-2); }
+.awards .y { display: inline-block; min-width: 56px; font-size: 13px; font-weight: 500; color: var(--ink-3); font-variant-numeric: tabular-nums; }
 
 /* Footer */
 footer {
