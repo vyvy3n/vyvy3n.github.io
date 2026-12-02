@@ -158,34 +158,22 @@ h2 {
 .news { list-style: none; margin: 0; padding: 0; }
 .news li {
   display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: 20px;
-  padding: 13px 0;
-  border-top: 1px solid var(--line);
+  grid-template-columns: 84px 1fr;
+  gap: 16px;
+  padding: 3px 0;
   font-size: 15px;
   color: var(--ink-2);
 }
-.news li:last-child { border-bottom: 1px solid var(--line); }
 .news time { font-size: 13px; font-weight: 500; color: var(--ink-3); padding-top: 2px; font-variant-numeric: tabular-nums; }
 .news strong { color: var(--ink); font-weight: 600; }
 
 /* Publications */
 .pubs { list-style: none; margin: 0; padding: 0; }
 .pub {
-  display: grid;
-  grid-template-columns: 96px 1fr;
-  gap: 20px;
   padding: 22px 0;
   border-top: 1px solid var(--line);
 }
 .pubs .pub:last-child { border-bottom: 1px solid var(--line); }
-.pub .year {
-  font-family: var(--serif);
-  font-size: 26px;
-  line-height: 1;
-  color: var(--ink-3);
-  padding-top: 2px;
-}
 .pub-title { font-size: 17px; font-weight: 600; line-height: 1.4; margin: 0 0 6px; letter-spacing: -.005em; }
 .pub-title a { border-bottom: 1px solid transparent; transition: border-color .15s, color .15s; }
 .pub-title a:hover { color: var(--accent); border-color: var(--accent); }
@@ -210,26 +198,38 @@ h2 {
 a.tag:hover { border-color: var(--ink); color: var(--ink); }
 .sep { color: var(--line); }
 
-/* Experience timeline */
-.timeline { list-style: none; margin: 0; padding: 0; }
-.role {
+/* Experience & education: logo left, details right */
+.entries { list-style: none; margin: 0; padding: 0; }
+.entry {
   display: grid;
-  grid-template-columns: 180px 1fr;
+  grid-template-columns: 64px 1fr;
   gap: 24px;
-  padding: 22px 0;
-  border-top: 1px solid var(--line);
+  padding: 18px 0;
+  align-items: start;
 }
-.timeline .role:last-child { border-bottom: 1px solid var(--line); }
-.role .when { font-size: 13px; color: var(--ink-3); padding-top: 3px; font-variant-numeric: tabular-nums; }
-.role h3 { font-size: 17px; font-weight: 600; margin: 0; line-height: 1.4; }
-.role .org { font-size: 15px; color: var(--ink-2); margin: 2px 0 10px; }
-.role ul { margin: 0; padding-left: 18px; color: var(--ink-2); font-size: 15px; }
-.role li { margin: 4px 0; }
-.role li::marker { color: var(--ink-3); }
-.role b { color: var(--ink); font-weight: 600; }
+.logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.entry-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.entry h3 { font-size: 17px; font-weight: 600; margin: 0; line-height: 1.4; }
+.entry h3 a { border-bottom: 1px solid transparent; transition: border-color .15s, color .15s; }
+.entry h3 a:hover { color: var(--accent); border-color: var(--accent); }
+.badge { font-size: 12px; font-weight: 500; color: var(--accent); background: var(--accent-soft); padding: 2px 9px; border-radius: 999px; margin-left: 6px; vertical-align: 2px; }
+.entry .when { font-size: 13px; color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.entry .org { font-size: 15px; color: var(--ink); margin: 2px 0 6px; }
+.entry p { margin: 0; font-size: 15px; color: var(--ink-2); }
+.entry b { color: var(--ink); font-weight: 600; }
 
-/* Two-column: awards + education */
-.duo { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+/* Awards */
 .plain { list-style: none; margin: 0; padding: 0; }
 .plain li {
   display: grid;
@@ -260,7 +260,6 @@ footer a:hover { color: var(--accent); }
 @media (max-width: 860px) {
   .nav-links { gap: 18px; }
   .themes { grid-template-columns: 1fr; }
-  .duo { grid-template-columns: 1fr; gap: 8px; }
 }
 
 @media (max-width: 680px) {
@@ -269,9 +268,10 @@ footer a:hover { color: var(--accent); }
   .hero { grid-template-columns: 1fr; gap: 28px; padding: 40px 0 40px; }
   .portrait { width: 128px; border-radius: 16px; order: -1; }
   h2 { font-size: 32px; }
-  .news li, .pub { grid-template-columns: 1fr; gap: 4px; }
-  .pub .year { font-size: 20px; }
-  .role { grid-template-columns: 1fr; gap: 4px; }
+  .news li { grid-template-columns: 1fr; gap: 0; padding: 5px 0; }
+  .entry { grid-template-columns: 48px 1fr; gap: 16px; }
+  .logo { width: 48px; height: 48px; border-radius: 12px; }
+  .entry-top { flex-direction: column; gap: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
