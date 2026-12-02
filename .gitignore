@@ -8,3 +8,8 @@ personal_info/
 
 # Thumbnails
 ._*
+
+# CV sources - do not commit
+Tianwei_Yue_CV.pdf
+Tianwei_Yue_CV.yaml
+.gstack/
